@@ -78,6 +78,13 @@
             >
               🧠 {{ t('expert') }}
             </button>
+            <button
+              class="diff-btn master"
+              :class="{ 'active': aiDifficulty === 'master' }"
+              @click="aiDifficulty = 'master'"
+            >
+              🧙‍♂️ {{ t('master') }}
+            </button>
           </div>
         </div>
       </div>
@@ -406,12 +413,27 @@ export default {
   animation: expertGlow 2s ease-in-out infinite;
 }
 
+.diff-btn.master {
+  background: linear-gradient(135deg, #000000, #434343);
+  border: 2px solid #00ff00;
+  animation: masterGlow 2s ease-in-out infinite;
+}
+
 @keyframes expertGlow {
   0%, 100% {
     box-shadow: 0 0 10px rgba(138, 45, 226, 0.5);
   }
   50% {
     box-shadow: 0 0 25px rgba(138, 45, 226, 1);
+  }
+}
+
+@keyframes masterGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 255, 0, 1);
   }
 }
 
