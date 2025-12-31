@@ -26,6 +26,7 @@ export const translations = {
     medium: 'Médio',
     hard: 'Difícil',
     expert: 'Expert',
+    master: 'Mestre',
     
     // Jogo
     checkersGame: 'Jogo de Damas',
@@ -89,6 +90,7 @@ export const translations = {
     medium: 'Medium',
     hard: 'Hard',
     expert: 'Expert',
+    master: 'Master',
     
     // Game
     checkersGame: 'Checkers Game',
@@ -152,6 +154,7 @@ export const translations = {
     medium: 'Medio',
     hard: 'Difícil',
     expert: 'Experto',
+    master: 'Maestro',
     
     // Juego
     checkersGame: 'Juego de Damas',
